@@ -99,8 +99,8 @@
             </a>
 
             <a 
-              href="/CV Miko Wahyu Andrianto.pdf" 
-              download="CV Miko Wahyu Andrianto.pdf"
+              href="/CV_Miko_Wahyu_Andrianto.pdf" 
+              download="CV_Miko_Wahyu_Andrianto.pdf"
               class="btn-secondary"
             >
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
